@@ -1,1 +1,50 @@
-/*  your css code here. If applicable */
+
+body {
+    background-color: #f8f8f8;
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 20px;
+}
+
+.book-library {
+    background-color: #ffffff;
+    width: 80%;
+    max-width: 1000px;
+    margin: 20px auto;
+    padding: 30px;
+    text-align: center;
+    border-radius: 10px;
+}
+
+.book {
+    display: inline-block;
+    width: 250px;
+    margin: 15px;
+    padding: 15px;
+    background-color: #ffffff;
+    border: 1px solid #dddddd;
+    border-radius: 8px;
+    vertical-align: top;
+}
+
+.book img {
+    width: 180px;
+    height: 250px;
+    object-fit: contain;
+}
+
+.book h2 {
+    font-size: 20px;
+    color: #333333;
+}
+
+.author {
+    color: #777777;
+    font-size: 14px;
+}
+
+.price-block {
+    color: #2ecc71;
+    font-size: 18px;
+    font-weight: bold;
+}
